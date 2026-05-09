@@ -1,7 +1,6 @@
 import os
 
-OUT = "/home/roofing-website"
-
+OUT = "."
 # ── SHARED CSS (inline for standalone HTML files) ──────────────────────────
 SHARED_CSS = open(f"{OUT}/shared.css").read()
 
